@@ -1,2 +1,2 @@
-# se-b2r
-Gästeportal se-b2r.com
+# literatur-news
+Literatur New aus allen Ländern

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://se-b2r.com/sitemap.xml
